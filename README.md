@@ -3,7 +3,7 @@
 Site for the Ved Vyas Foundation.
 
 Next.js 16 (App Router), TypeScript, Tailwind, shadcn-style components, matching
-the branding of bhagavadgita.com. Every route is statically prerendered.
+the branding of bhagavadgita.com. Every route is prerendered and refreshed daily.
 
 ## Develop
 
@@ -17,7 +17,7 @@ npm run build
 
 | Route | Purpose |
 |---|---|
-| `/` | Foundation home: mission, the five products, contribute |
+| `/` | Foundation home: mission, products, contribute |
 | `/ved-vyas` | Who Ved Vyas was. Targets the "ved vyas" search cluster, carries FAQ schema |
 | `/about` | The foundation itself |
 

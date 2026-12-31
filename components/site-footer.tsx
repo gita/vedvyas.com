@@ -11,7 +11,7 @@ export function SiteFooter() {
               {site.name}
             </p>
             <p className="mt-2 max-w-xs text-sm leading-relaxed text-muted-foreground">
-              Free, ad-free apps for the Bhagavad Gita and the scriptures of
+              Free, ad-free apps for the Bhagavad Gita, the Ramayana and the scriptures of
               Sanatan Dharma.
             </p>
           </div>

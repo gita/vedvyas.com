@@ -16,7 +16,7 @@ export const site = {
    * Reassembled at runtime by components/obfuscated-email.tsx.
    */
   emailUser: "contact",
-  emailDomain: "bhagavadgita.io",
+  emailDomain: "vedvyas.com",
   social: {
     github: "https://github.com/gita",
     linkedin: "https://www.linkedin.com/company/vedvyas/",
@@ -66,6 +66,8 @@ export type Project = {
   href: string;
   /** Rendered as small secondary actions that sit above the card-wide link. */
   links?: { label: string; href: string }[];
+  /** Set for mobile apps. Feeds operatingSystem in the structured data. */
+  platforms?: string;
   /** Path under /public. */
   image: string;
   /** Alt text describing the artwork, not the product. */
@@ -75,7 +77,7 @@ export type Project = {
 
 export const projectsHeading = "What we build";
 export const projectsIntro =
-  "Five free products for reading, listening, studying, and applying the teachings of Sanatan Dharma in daily life.";
+  "Free websites and apps for reading, listening, studying, and applying the teachings of Sanatan Dharma in daily life.";
 
 export const projects: Project[] = [
   {
@@ -96,6 +98,7 @@ export const projects: Project[] = [
       "Carry the complete Bhagavad Gita on iOS and Android. Read offline, receive a daily verse, save bookmarks, listen to recitations, and explore the same translations and commentaries wherever you are.",
     cta: "Get the app",
     href: "https://bhagavadgita.com/bhagavad-gita-app",
+    platforms: "iOS, Android",
     links: [
       {
         label: "App Store",
@@ -118,6 +121,27 @@ export const projects: Project[] = [
     href: "https://bhagavadgita.com/gitagpt",
     image: "/shots/gitagpt.webp",
     imageAlt: "The GitaGPT chat screen inviting a question about life, dharma or karma",
+  },
+  {
+    name: "Ramayana.com",
+    tagline: "The Ramayana, verse by verse",
+    description:
+      "Read the Ramcharitmanas of Goswami Tulsidas and the Valmiki Ramayana, with the original verses and their meaning in Hindi and English, along with Sunderkand and songs.",
+    cta: "Read the Ramayana",
+    href: "https://ramayana.com",
+    image: "/shots/ramayana.webp",
+    imageAlt: "The Ramayana.com home page, showing the court of Shri Ram and Mata Sita",
+  },
+  {
+    name: "Ramayan App",
+    tagline: "The complete Ramayan on your phone",
+    description:
+      "The complete Ramcharitmanas and Valmiki Ramayana on Android, from the Gita Press editions. Read offline, follow a plan for Sundarkand or a nine day path, and share verses with family.",
+    cta: "Get the app",
+    href: "https://play.google.com/store/apps/details?id=com.ramayana.ramcharitmanas",
+    platforms: "Android",
+    image: "/shots/ramayan-app.webp",
+    imageAlt: "The Ramayan app home screen, with Shri Ram, Mata Sita and Lakshman above the verse of the day",
   },
   {
     name: "Hanuman Chalisa",
@@ -187,5 +211,5 @@ export const cta = {
 export const meta = {
   title: "Ved Vyas Foundation | Free Sanatan Dharma Apps",
   description:
-    "Ved Vyas Foundation builds free, ad-free web and mobile apps for the Bhagavad Gita, GitaGPT, Hanuman Chalisa, and Sanatan Dharma scriptures worldwide.",
+    "Ved Vyas Foundation builds free, ad-free web and mobile apps for the Bhagavad Gita, Ramayana, Hanuman Chalisa and other Sanatan Dharma scriptures.",
 };

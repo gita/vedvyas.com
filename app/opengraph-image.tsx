@@ -9,7 +9,7 @@ export default async function OpengraphImage() {
     eyebrow: 'Ved Vyas Foundation',
     title: 'Ancient wisdom, made for life today',
     description:
-      'Free, ad-free apps for the Bhagavad Gita and the scriptures of Sanatan Dharma.',
+      'Free, ad-free apps for the Bhagavad Gita, the Ramayana and the scriptures of Sanatan Dharma.',
     image: 'og/ved-vyas.jpg',
   })
 }

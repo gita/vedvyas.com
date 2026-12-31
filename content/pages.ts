@@ -128,7 +128,7 @@ export const aboutPage = {
     {
       heading: "What We Build",
       body: [
-        "We create BhagavadGita.com, a Bhagavad Gita mobile app, GitaGPT, Hanuman Chalisa and Radha Krishna. These products serve different ways of reading, listening, studying and asking questions while keeping the scripture or devotional text central.",
+        "We create BhagavadGita.com, a Bhagavad Gita mobile app, GitaGPT, Ramayana.com, a Ramayan mobile app, Hanuman Chalisa and Radha Krishna. These products serve different ways of reading, listening, studying and asking questions while keeping the scripture or devotional text central.",
         "Our team has also shipped some of the earliest AI applications built on a Hindu scripture. We use new technology with care, giving readers useful tools while keeping access simple and the purpose clear.",
       ],
     },

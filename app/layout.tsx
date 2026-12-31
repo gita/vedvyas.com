@@ -24,6 +24,9 @@ const devanagari = Noto_Serif_Devanagari({
   display: "swap",
 });
 
+/** Rebuild daily, so the footer year is never left behind at New Year. */
+export const revalidate = 86400;
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
@@ -94,15 +97,15 @@ function buildJsonLd() {
   const org = `${site.url}/#organization`;
 
   const productNodes = projects.map((project) => ({
-    "@type": project.links?.length ? "MobileApplication" : "WebSite",
+    "@type": project.platforms ? "MobileApplication" : "WebSite",
     "@id": `${site.url}/#${project.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`,
     name: project.name,
     url: project.href,
     description: project.description,
-    ...(project.links?.length
+    ...(project.platforms
       ? {
           applicationCategory: "ReferenceApplication",
-          operatingSystem: "iOS, Android",
+          operatingSystem: project.platforms,
         }
       : {}),
     publisher: { "@id": org },
@@ -146,10 +149,11 @@ function buildJsonLd() {
         },
         description: meta.description,
         slogan: "Ancient wisdom, made for life today",
-        nonprofitStatus: "Nonprofit501c3",
         sameAs: [site.social.github, site.social.linkedin, site.social.twitter],
         knowsAbout: [
           "Bhagavad Gita",
+          "Ramayana",
+          "Ramcharitmanas",
           "Mahabharata",
           "Vedas",
           "Sanatan Dharma",
