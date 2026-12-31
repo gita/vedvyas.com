@@ -1,6 +1,10 @@
 import { ObfuscatedEmail } from "@/components/obfuscated-email";
 import { projects, site } from "@/content/site";
 
+/** The foundation is in India, but build servers run on UTC. */
+const currentYear = () =>
+  new Intl.DateTimeFormat("en", { year: "numeric", timeZone: "Asia/Kolkata" }).format(new Date());
+
 export function SiteFooter() {
   return (
     <footer className="border-t border-border/60 bg-accent/20 py-14">
@@ -105,7 +109,7 @@ export function SiteFooter() {
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-border/60 pt-6 text-sm text-muted-foreground sm:flex-row sm:items-start">
           <div>
             <p>
-              &copy; {new Date().getFullYear()} {site.name}
+              &copy; {currentYear()} {site.name}
             </p>
             <p className="mt-1 text-xs leading-relaxed text-muted-foreground/80">
               A registered non-profit in India. CIN: U85300HR2022NPL106949.
